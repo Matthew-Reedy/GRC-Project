@@ -10,7 +10,7 @@ Assess AHC's security posture from the CISO briefing and directorate notes, buil
 
 | Deliverable | Version | Description |
 |---|---|---|
-| [Risk register](deliverables/AHC_Risk_Register.xlsx) | v1.2 | 28 risks scored on a 5x5 likelihood and impact scale. Tabs: About, Risk Register, CIO Decisions, Scoring Legend, Heat Map, Audit Findings, Compensating Controls, Owners |
+| [Risk register](deliverables/AHC_Risk_Register.md) ([xlsx](deliverables/AHC_Risk_Register.xlsx)) | v1.2 | 28 risks scored on a 5x5 likelihood and impact scale. Tabs: About, Risk Register, CIO Decisions, Scoring Legend, Heat Map, Audit Findings, Compensating Controls, Owners |
 | [Security policy set](deliverables/AHC_Security_Policy_Set.pdf) ([docx](deliverables/AHC_Security_Policy_Set.docx)) | v0.1 draft | 16 policies (POL-01 to POL-16) with purpose, statements, roles, framework mapping and linked risk IDs |
 | [Weekly journal](journal/Reedy_Week1_Journal.pdf) ([docx](journal/Reedy_Week1_Journal.docx)) | Final | What I contributed, what changed and why, sources checked, and open questions |
 | [Policy generator](policy-as-code/) | 0.1.0 | Node.js script that builds the policy set from structured content |

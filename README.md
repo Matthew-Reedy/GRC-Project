@@ -38,6 +38,7 @@ GRC-Project/
     ├── README.md                 Week summary, key findings and how to read each file
     ├── deliverables/
     │   ├── AHC_Risk_Register.xlsx        Risk register v1.2 (28 risks, 8 tabs)
+    │   ├── AHC_Risk_Register.md          Same, readable in the browser
     │   ├── AHC_Security_Policy_Set.docx  Policy set v0.1 draft (16 policies, 42 pages)
     │   └── AHC_Security_Policy_Set.pdf   Same, for in-browser reading
     ├── journal/                  Weekly professional journal (docx and pdf)
